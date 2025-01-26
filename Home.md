@@ -3,4 +3,4 @@
 
 ## Перечень статей:
 
-- [Don't push me](./Don't%20push%20me.md)
+- [Don't push me](https://github.com/LEVLLN/levkey_articles/wiki/Don't-push-me)
