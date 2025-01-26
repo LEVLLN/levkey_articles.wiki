@@ -1,5 +1,5 @@
 ### Contacts
 
-Telegram direct: @Lev_key
+Telegram direct: https://t.me/lev_key
 
-Telegram channel: @lev_key_stories
+Telegram channel: https://t.me/lev_key_stories
